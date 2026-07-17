@@ -91,7 +91,7 @@ const principleStyles: PrincipleStyle[] = [
   },
 ];
 
-export default function Experience() {
+export default function Principles() {
   const { t } = useLanguage();
 
   const principles = t.principles.items.map((item, index) => ({

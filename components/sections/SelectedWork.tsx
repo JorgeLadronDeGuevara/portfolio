@@ -16,7 +16,10 @@ export default function SelectedWork() {
 
   const { t } = useLanguage();
   return (
-    <section id="work" className="relative overflow-hidden pt-16 pb-24 md:pt-20 md:pb-28">
+    <section
+      id="work"
+      className="relative overflow-hidden pt-16 pb-12 md:pt-20 md:pb-14"
+    >
       <div className="absolute left-1/2 top-10 -z-10 h-[700px] w-[700px] -translate-x-1/2 rounded-full bg-cyan-500/10 blur-[180px]" />
       <div className="absolute right-0 top-40 -z-10 h-[500px] w-[500px] rounded-full bg-purple-500/10 blur-[160px]" />
 
@@ -77,7 +80,7 @@ export default function SelectedWork() {
         </div>
 
         <FadeIn delay={0.2}>
-          <div className="mt-8 flex justify-center">
+          <div className="mt-6 flex justify-center">
             <div className="rounded-full border border-violet-400/40 bg-violet-500/5 px-6 py-3 text-sm text-white/80 shadow-[0_0_35px_rgba(168,85,247,0.15)]">
               {t.work.moreProjects}
             </div>

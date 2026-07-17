@@ -14,7 +14,7 @@ export default function Navbar() {
     { label: t.nav.home, href: "#" },
     { label: t.nav.about, href: "#about" },
     { label: t.nav.work, href: "#work" },
-    { label: t.nav.experience, href: "#experience" },
+    { label: t.nav.principles, href: "#principles" },
     { label: t.nav.stack, href: "#stack" },
     { label: t.nav.contact, href: "#contact" },
   ];

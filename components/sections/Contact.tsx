@@ -114,8 +114,10 @@ export default function Contact() {
               border
               border-violet-500/65
               bg-[#040a16]/95
-              px-6
-              py-7
+              px-4
+              py-6
+              sm:px-8
+              sm:py-8
               shadow-[0_0_70px_rgba(59,130,246,0.07)]
               backdrop-blur-xl
               sm:px-8
@@ -205,6 +207,7 @@ export default function Contact() {
                 relative
                 z-10
                 grid
+                min-w-0
                 items-center
                 gap-9
                 lg:grid-cols-[0.98fr_1.02fr]
@@ -213,7 +216,7 @@ export default function Contact() {
               "
             >
               {/* Columna izquierda */}
-              <div className="lg:pr-2">
+              <div className="min-w-0 lg:pr-2">
                 <div className="mb-4 flex items-center gap-3">
                   <div className="flex items-center">
                     <span
@@ -254,24 +257,24 @@ export default function Contact() {
                 <h2
                   className="
                     max-w-[620px]
-                    text-[34px]
+                    break-words
+                    text-[32px]
                     font-black
-                    leading-[1.02]
-                    tracking-[-0.045em]
+                    leading-[1.05]
+                    tracking-[-0.04em]
                     text-white
                     sm:text-[40px]
                     lg:text-[44px]
                     xl:text-[48px]
                   "
                 >
-                  <span className="whitespace-nowrap">
+                  <span className="block">
                     {t.contact.titleLine1}
                   </span>
 
-                  <br />
-
                   <span
                     className="
+                      block
                       bg-gradient-to-r
                       from-blue-500
                       via-blue-400
@@ -313,6 +316,7 @@ export default function Contact() {
                   className="
                     mt-5
                     max-w-[540px]
+                    break-words
                     text-[15px]
                     leading-7
                     text-slate-400
@@ -324,7 +328,7 @@ export default function Contact() {
               </div>
 
               {/* Columna derecha */}
-              <div className="grid gap-3">
+              <div className="grid min-w-0 gap-3">
                 {links.map((link) => {
                   const Icon = link.icon;
                   const isExternal = link.href.startsWith("http");
@@ -340,9 +344,12 @@ export default function Contact() {
                         group
                         flex
                         min-h-[82px]
+                        w-full
+                        min-w-0
                         items-center
                         justify-between
-                        gap-4
+                        gap-3
+                        overflow-hidden
                         rounded-[1.1rem]
                         border
                         border-blue-400/[0.18]
@@ -356,12 +363,13 @@ export default function Contact() {
                         hover:-translate-y-1
                         hover:bg-[#081225]
                         sm:min-h-[88px]
+                        sm:gap-4
                         sm:px-5
                         lg:min-h-[92px]
                         ${link.hoverStyle}
                       `}
                     >
-                      <div className="flex min-w-0 items-center gap-4 sm:gap-5">
+                      <div className="flex min-w-0 flex-1 items-center gap-4 sm:gap-5">
                         <div
                           className={`
                             flex
@@ -395,7 +403,7 @@ export default function Contact() {
                           />
                         </div>
 
-                        <div className="min-w-0">
+                        <div className="min-w-0 flex-1">
                           <p
                             className="
                               text-base
@@ -412,6 +420,7 @@ export default function Contact() {
                           <p
                             className="
                               mt-1
+                              max-w-full
                               truncate
                               text-sm
                               text-slate-400

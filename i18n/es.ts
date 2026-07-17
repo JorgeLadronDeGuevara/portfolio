@@ -3,7 +3,7 @@ export const es = {
     home: "Inicio",
     about: "Sobre mí",
     work: "Proyectos",
-    experience: "Experiencia",
+    principles: "Principios",
     stack: "Tecnologías",
     contact: "Contacto",
   },
