@@ -30,7 +30,7 @@ export default function Hero() {
   const resumePath =
     language === "es"
       ? "/cv/Jorge_Ladron_De_Guevara_CV_ES.pdf"
-      : "/cv/Jorge-Ladron-de-Guevara-Resume-EN.pdf";
+      : "/cv/Jorge-Ladron-De-Guevara-Resume-EN.pdf";
 
   const resumeFileName =
     language === "es"
